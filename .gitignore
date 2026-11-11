@@ -1,0 +1,29 @@
+node_modules/
+dist/
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+.npmrc
+credentials.json
+secrets.json
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.log
+.cache/
+coverage/
+test-results/
+playwright-report/
