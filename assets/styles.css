@@ -98,6 +98,8 @@ p { margin-bottom: 22px; }
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 30px; padding-bottom: 65px; }
 .contact-card { border-top: 1px solid var(--line); padding: 28px 24px; background: var(--surface); border-radius: 4px; }
 .status { display: inline-block; font-size: 13px; color: var(--muted); background: var(--surface); padding: 7px 12px; border: 1px solid var(--line); border-radius: 4px; }
+.status-link { color: var(--ink); text-decoration: none; transition: border-color .2s ease, color .2s ease, background .2s ease; }
+.status-link:hover, .status-link:focus-visible { color: var(--blue-dark); border-color: var(--blue-dark); background: var(--blue-soft); }
 .writing-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) 160px; border-top: 1px solid var(--line); padding: 28px 0; gap: 30px; align-items: start; }
 .writing-row p { color: var(--muted); font-size: 16px; margin: 0; }
 .writing-row h3 { font-size: 26px; overflow-wrap: anywhere; }
