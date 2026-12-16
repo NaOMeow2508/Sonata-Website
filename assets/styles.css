@@ -26,7 +26,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.16; tex
 h1 { font-size: clamp(44px, 5.4vw, 72px); letter-spacing: -.035em; margin-bottom: 28px; }
 h2 { font-size: clamp(32px, 3.5vw, 44px); letter-spacing: -.025em; }
 h3 { font-size: 28px; letter-spacing: -.015em; }
-p { margin-bottom: 22px; }
+p { margin-bottom: 22px; orphans: 2; widows: 2; }
 .wrap { width: min(1180px, calc(100% - 80px)); margin: auto; }
 .skip { position: absolute; top: -100px; background: var(--ink); color: var(--paper); padding: 12px; z-index: 10; }
 .skip:focus { top: 0; }
@@ -139,12 +139,17 @@ p { margin-bottom: 22px; }
   .hero h1 { font-size: clamp(32px, 8vw, 46px); }
   .hero-art { max-width: 280px; padding: 16px; margin: auto; }
   .art-caption { font-size: 11px; letter-spacing: .3px; }
-  .intro { font-size: 17px; }
+  body { line-height: 1.8; text-autospace: normal; }
+  p { text-wrap: pretty; }
+  h1, h2, h3 { text-wrap: balance; }
+  .intro { font-size: 17px; max-inline-size: 34em; }
   .band { font-size: 11px; gap: 12px 18px; }
   .section { padding: 48px 0; }
   .section-head { align-items: start; flex-direction: column; gap: 16px; }
   .project { gap: 12px; grid-template-columns: 26px minmax(0, 1fr); padding: 26px 10px; }
   .project h3 { font-size: 26px; }
+  .project h3, .project p { text-wrap: balance; }
+  .project p { max-inline-size: 34em; }
   .project-meta span { display: block; margin: 8px 0 0; }
   .split, .details, .contact-grid, .writing-row { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .soft { padding: 26px; margin-bottom: 44px; }
@@ -159,7 +164,15 @@ p { margin-bottom: 22px; }
   .writing-row .status { grid-column: auto; justify-self: start; }
   .contact-grid { gap: 24px; }
   .contact-card { padding: 24px; }
+  .contact-card .button { width: 100%; max-width: 100%; overflow-wrap: anywhere; word-break: break-word; text-align: center; }
   .note { padding: 18px 20px; }
+}
+
+/* Editorial wrapping helpers for future copy additions. */
+.nowrap { white-space: nowrap; }
+.mobile-break { display: none; }
+@media (max-width: 600px) {
+  .mobile-break { display: block; }
 }
 
 /* No motion effects; respect reduced-motion preference for anchor scrolling. */
