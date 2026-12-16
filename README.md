@@ -16,7 +16,7 @@
 | `ueber-mich.html` | Über mich：个人背景和待补充的履历 |
 | `projekte.html` | 三个项目的目录 |
 | `projekt-sonata.html` | 移民母亲与 3–7 岁儿童双轨游戏化学习 App 概念 |
-| `projekt-bildungsmobilitaet.html` | 数字学习环境与中德教育流动性研究 |
+| `projekt-bildungsmobilitaet.html` | 数字技术、社会关系与日常学习空间的数字学习生态研究 |
 | `projekt-schule.html` | 社会再生产与政治主体形成研究 |
 | `writing.html` | 论文、文章、创意写作的空状态 |
 | `kontakt.html` | 邮箱与简历预留位置 |
