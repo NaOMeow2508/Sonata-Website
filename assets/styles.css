@@ -101,6 +101,9 @@ p { margin-bottom: 22px; orphans: 2; widows: 2; }
 .status-link { color: var(--ink); text-decoration: none; transition: border-color .2s ease, color .2s ease, background .2s ease; }
 .status-link:hover, .status-link:focus-visible { color: var(--blue-dark); border-color: var(--blue-dark); background: var(--blue-soft); }
 .writing-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) 160px; border-top: 1px solid var(--line); padding: 28px 0; gap: 30px; align-items: start; }
+.writing-link { color: inherit; text-decoration: none; }
+.writing-link:hover, .writing-link:focus-visible { color: var(--ink); background: var(--blue-soft); box-shadow: inset 3px 0 var(--gold); padding-left: 16px; padding-right: 16px; }
+.writing-link:hover h3, .writing-link:focus-visible h3 { color: var(--blue-dark); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 6px; text-decoration-thickness: 1px; }
 .writing-row p { color: var(--muted); font-size: 16px; margin: 0; }
 .writing-row h3 { font-size: 26px; overflow-wrap: anywhere; }
 .prose { max-width: 760px; padding-bottom: 65px; }
