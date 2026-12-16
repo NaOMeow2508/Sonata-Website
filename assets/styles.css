@@ -109,6 +109,8 @@ p { margin-bottom: 22px; orphans: 2; widows: 2; }
 .prose { max-width: 760px; padding-bottom: 65px; }
 .prose h2 { font-size: 30px; margin-top: 36px; }
 .prose p { color: var(--muted); }
+.writing-capabilities li + li { margin-top: 16px; }
+.writing-detail blockquote { margin: 32px 0 0; padding: 22px 24px; border-left: 3px solid var(--gold); background: var(--surface); color: var(--ink); font-family: var(--serif); font-size: 21px; line-height: 1.5; }
 
 /* Tablet: keep text columns comfortable before they become too narrow. */
 @media (max-width: 900px) {
