@@ -17,7 +17,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.75 var(--sans); }
-a { color: inherit; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+a { color: inherit; text-underline-offset: 5px; text-decoration-thickness: 1px; font-variant-emoji: text; }
 a:hover { color: var(--blue-dark); text-decoration-color: var(--gold); }
 button { font: inherit; color: inherit; cursor: pointer; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 5px; }
