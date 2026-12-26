@@ -256,3 +256,15 @@ p { margin-bottom: 22px; orphans: 2; widows: 2; }
   .sonata-project .concept-example { padding: 20px; }
   .sonata-project .detail-content > section { padding-top: 28px; padding-bottom: 28px; }
 }
+/* Mein Weg entry */
+.contact-card { overflow-wrap: anywhere; hyphens: auto; }
+.contact-card .button { max-width: 100%; text-align: center; }
+.weg-note { font-size: 15px; color: var(--muted); margin: 18px 0 0; }
+@media (min-width: 601px) and (max-width: 760px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 380px) {
+  .header .brand { flex: 1 1 170px; font-size: 16px; }
+  .header .brand small { font-size: 9px; line-height: 1.4; }
+  .header .menu { padding-inline: 8px; font-size: 14px; }
+}
