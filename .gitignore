@@ -27,3 +27,6 @@ Desktop.ini
 coverage/
 test-results/
 playwright-report/
+
+dist-ssr/
+*.tsbuildinfo
