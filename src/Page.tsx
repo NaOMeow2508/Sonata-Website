@@ -17,6 +17,7 @@ const flags = ["sky", "lemon", "tangerine"] as const
 
 function options(base: string, current?: string): HTMLReactParserOptions {
   let cards = 0
+  let projects = 0
   const self: HTMLReactParserOptions = {
     replace(domNode) {
       if (domNode.type !== "tag") return
@@ -39,7 +40,7 @@ function options(base: string, current?: string): HTMLReactParserOptions {
       if (has("detail-content") || has("prose")) return sheet("manuscript")
       if (has("project-list")) return <div className="cards rows">{kids()}</div>
       if (el.name === "a" && has("project")) {
-        const i = cards++
+        const i = projects++
         return (
           <a className="card-link" href={el.attribs.href}>
             <IndexCard className="card" seed={el.attribs.href} tilt={[-0.5, 0.4, -0.3][i % 3]} flag={flags[i % 3]}>

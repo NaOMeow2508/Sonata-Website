@@ -2,10 +2,10 @@ import { useEffect, useRef, useState } from "react"
 
 const nav = [
   ["index.html", "Startseite"],
-  ["ueber-mich.html", "Über mich"],
-  ["mein-weg/", "Mein Weg"],
   ["projekte.html", "Projekte"],
   ["writing.html", "Writing"],
+  ["ueber-mich.html", "Über mich"],
+  ["mein-weg/", "Mein Weg"],
   ["kontakt.html", "Kontakt"],
 ]
 

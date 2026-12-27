@@ -38,6 +38,8 @@ npm run preview
 
 内页按 HTML 的 class 名套用组件（见 `src/Page.tsx`），修改时保留现有 class。首页两处不一致时 `npm run check` 会报错。
 
+首页的 Writing 预览取自 `content/writing.html`：给条目加 `data-featured`（结构照现有条目）即出现在首页，最多三篇。
+
 新增页面：在 `content/` 放一个同样结构的 `.html` 文件，构建时自动生成同名网址。
 
 ## 其他文件
