@@ -1,0 +1,22 @@
+{
+  "dossier": {
+    "title": "Integrationskurse und Bildungsteilhabe von Kindern",
+    "type": "Datendossier",
+    "pages": "8 Seiten",
+    "date": "Stand Oktober 2026",
+    "url": "assets/documents/kleine-welten/datengrundlage-integrationskurse-kinder-de.pdf",
+    "filename": "datengrundlage-integrationskurse-kinder-de.pdf"
+  },
+  "goethe": {
+    "institution": "Goethe-Institut",
+    "title": "Goethe-Zertifikat A1 – Start Deutsch 1: Wortliste",
+    "description": "Die Wortliste dient als Orientierung für die Auswahl und sprachliche Einordnung des Wortschatzes im Lernbereich für Mütter sowie für die Gestaltung sprachlich zugänglicher Bildergeschichten.",
+    "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  },
+  "curriculum": {
+    "institution": "Bundesamt für Migration und Flüchtlinge / Goethe-Institut",
+    "title": "Rahmencurriculum für Integrationskurse – Deutsch als Zweitsprache",
+    "description": "Das Rahmencurriculum dient als Orientierung für die Auswahl lebensnaher Themen und kommunikativer Lernziele. Alltagssituationen wie Einkaufen, Mobilität und Wohnen bilden dabei Anknüpfungspunkte für die Geschichten und gemeinsamen Lernaktivitäten.",
+    "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Integrationskurse/Kurstraeger/KonzepteLeitfaeden/rahmencurriculum-integrationskurs.pdf?__blob=publicationFile&v=8"
+  }
+}

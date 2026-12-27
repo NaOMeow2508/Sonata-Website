@@ -2,6 +2,9 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs"
 import path from "node:path"
 import { htmlToDOM } from "html-react-parser"
+import { expand } from "./content/expand.mjs"
+
+const documents = JSON.parse(readFileSync("content/documents.json", "utf8"))
 
 const kids = (n) => n.children ?? []
 const all = (nodes) => nodes.flatMap((n) => [n, ...all(kids(n))])
@@ -19,7 +22,7 @@ const body = (s, start) => s.slice(s.indexOf(start), s.indexOf("</body>"))
 let failed = 0
 const pages = readdirSync("content", { recursive: true }).filter((f) => f.endsWith(".html"))
 for (const page of pages) {
-  const from = body(readFileSync(path.join("content", page), "utf8"), '<a class="skip"')
+  const from = body(expand(readFileSync(path.join("content", page), "utf8"), documents), '<a class="skip"')
   let to = body(readFileSync(path.join("dist", page), "utf8"), '<div id="root">')
   const problems = []
   // The Home writing list is generated from writing.html: check it against that page, then drop it.

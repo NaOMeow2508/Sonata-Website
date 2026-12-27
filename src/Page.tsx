@@ -34,6 +34,13 @@ function options(base: string, current?: string): HTMLReactParserOptions {
 
       if (has("header")) return <Header base={base} current={current} />
       if (has("page-hero")) return sheet("cover-page")
+      if (has("research")) {
+        return (
+          <Paper {...props()} className={`${el.attribs.class} slip`} tilt={false} fastener="clip" seed="research">
+            {kids()}
+          </Paper>
+        )
+      }
       if (has("contact-card")) return sheet("pinned", true)
       if (has("concept-placeholder")) return sheet("slip", true)
       if (has("note") || has("concept-example")) return sheet("slip")
