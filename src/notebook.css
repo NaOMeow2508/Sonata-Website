@@ -235,3 +235,15 @@ a { font-variant-emoji: text; }
 .contact-card .button, .pinned .button { max-width: 100%; overflow-wrap: anywhere; text-align: center; }@media (max-width: 600px) { .pinned .button { width: 100%; justify-content: center; gap: 8px; padding-inline: 8px; font-size: .9rem; } .pinned.pinned { padding-inline: 20px; } }
 /* drawn flags, ribbons and page stacks bleed past their sheets; clip (not hidden) keeps sticky working */
 #root { overflow-x: clip; }
+
+/* learning scenario: one sheet, three steps divided by rules */
+.scenario h3 { margin-bottom: .25rem; }
+.scenario-title { font: 1.2rem var(--hand); }
+.scenario ol { list-style: none; padding: 0; margin: 0; }
+.scenario li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; padding: 20px 0 4px; border-top: 1.5px dashed var(--ll-ink-muted); }
+.step { font: 700 1.4rem var(--hand); color: var(--navy); }
+.scenario h4 { margin: 0 0 .5rem; font: 700 1.25rem/1.4 var(--hand); color: var(--navy); hyphens: auto; overflow-wrap: break-word; }
+.say { font: 1.25rem/1.6 var(--hand); color: var(--navy); margin-bottom: .5rem; }
+.say span { background: linear-gradient(transparent 55%, color-mix(in srgb, var(--gold) 40%, transparent) 55%); box-decoration-break: clone; }
+.didactic { border-top: 1.5px dashed var(--ll-ink-muted); padding-top: 14px; font-size: .9rem; color: var(--ll-ink-muted); }
+@media (max-width: 600px) { .scenario li { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
